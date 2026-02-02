@@ -1,0 +1,16 @@
+/* SELECTOR UNIVERSAL*/
+* {margin: 5px;}
+
+/* SELECTOR DE ELEMENTO*/
+h1 {color: #707070; font-style: italic;}
+
+/*SELECTOR DE IDENTIFICADOR*/
+#introduction { border-style: dotted; padding: 1em; }
+
+/*SELECTOR DE CLASE*/
+.positivo { color: deep grey; font-weight: bolder; }
+.negativo { color: blue; font-weight: bolder; }
+
+/*SELECTOR DE ATRIBUTO*/
+inpuT[type] { background-color: #ff7676; }
+inpuT[type=text] { color: lightseagreen; font-weight: bolder; }

@@ -1,0 +1,108 @@
+*{
+	padding:0%;
+	margin: 0%;
+	box-sizing: border-box;
+	font-family: 'Courier New', Courier, monospace;
+}
+body{
+	background-color: rgb(208, 242, 255);
+	display: flex;
+	flex-direction: column;
+	min-height: 100vh;
+}
+.bloque3 img {
+    float: left;
+    width: 250px;
+    margin: 0 15px 10px 0;
+}
+header{
+	background-color: rgb(164, 211, 255);
+	display: flex;
+	justify-content: space-around;
+	align-items: center;
+	padding: 15px;
+}
+
+header a {
+text-decoration: none;
+}
+header h1{
+	color: rgb(0, 0, 0);
+}
+nav a{
+	background-color: rgb(255, 221, 170);
+	color:#be8b3e;
+	display: inline-block;
+	padding-left: 5px;
+	padding-right: 5px;
+	text-transform: uppercase;
+	font-weight: 10px;
+	
+}
+nav a:hover{
+	background-color: #be8b3e ;
+	color:rgb(255, 221, 170);
+	display: inline-block;
+	padding-left: 5px;
+	padding-right: 5px;
+}
+.bloque4 {
+    display: flex;
+    gap: 20px;
+}
+.bloque4 .card {
+    width: 30%;
+    border: 5px;
+    border-radius: 10px;
+    padding: 3%;
+    text-align: left;
+}
+.bloque4 img {
+    width: 100%;
+	height: 250px;
+    border-radius: 10px;
+	object-fit: cover;
+}
+
+.bloque4 p {
+text-align: justify;
+}
+
+.bloque4 h3 {
+text-align: center;
+}
+
+@media (max-width: 680px) {
+	header{
+		flex-direction: column;
+	}
+	nav{
+		flex-direction: column;
+		align-items: center;
+		padding-top: 15px;
+	}
+}
+footer{
+	background-color: rgb(164, 211, 255);
+	display: flex;
+	justify-content: space-around;
+	align-items: center;
+	padding: 9;
+}
+main {
+	flex: 1;
+	padding: 15px;
+}
+footer {
+	width: 100%;
+	
+	bottom: 0;
+	display: flex;
+}
+footer div{
+	margin: 20px;
+}
+footer div a{
+	text-decoration: none;
+	color: rgb(0, 0, 0);
+}
